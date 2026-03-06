@@ -1,0 +1,6 @@
+[
+  {"email": "admin@acmecorp.com", "password": "admin123", "role": "admin", "custodian_id": null},
+  {"email": "sarah.chen@acmecorp.com", "password": "custodian123", "role": "custodian"},
+  {"email": "michael.torres@acmecorp.com", "password": "custodian123", "role": "custodian"},
+  {"email": "jennifer.patel@acmecorp.com", "password": "custodian123", "role": "custodian"}
+]

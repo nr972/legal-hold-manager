@@ -1,0 +1,35 @@
+[
+  {
+    "matter_name": "Acme Corp v. TechStart Inc. - Patent Infringement",
+    "description": "Patent infringement lawsuit filed by TechStart Inc. alleging unauthorized use of patented compression algorithms in our cloud storage product.",
+    "trigger_event": "Receipt of complaint and summons on 2025-11-15",
+    "scope_data_types": "Email, Slack messages, source code repositories, design documents, product roadmaps",
+    "scope_date_start": "2023-01-01",
+    "scope_date_end": null,
+    "scope_subject_matter": "All documents related to cloud storage product development, compression algorithms, and communications with TechStart Inc.",
+    "status": "active",
+    "custodian_emails": ["sarah.chen@acmecorp.com", "david.kim@acmecorp.com", "james.brown@acmecorp.com"]
+  },
+  {
+    "matter_name": "DOJ Investigation - Antitrust Review",
+    "description": "Department of Justice investigation into potential anticompetitive practices in enterprise software licensing agreements.",
+    "trigger_event": "CID received from DOJ Antitrust Division on 2025-09-01",
+    "scope_data_types": "Email, pricing documents, sales contracts, competitive analysis reports, board meeting minutes",
+    "scope_date_start": "2022-06-01",
+    "scope_date_end": null,
+    "scope_subject_matter": "Enterprise licensing terms, pricing strategies, competitor communications, market analysis, and board discussions about market position.",
+    "status": "active",
+    "custodian_emails": ["michael.torres@acmecorp.com", "jennifer.patel@acmecorp.com", "amanda.garcia@acmecorp.com", "robert.williams@acmecorp.com"]
+  },
+  {
+    "matter_name": "Former Employee Wrongful Termination - Martinez v. Acme",
+    "description": "Employment discrimination and wrongful termination claim by former employee Carlos Martinez.",
+    "trigger_event": "EEOC charge received on 2025-06-10",
+    "scope_data_types": "Email, HR records, performance reviews, Slack messages, meeting notes",
+    "scope_date_start": "2024-01-01",
+    "scope_date_end": "2025-06-10",
+    "scope_subject_matter": "All documents related to Carlos Martinez's employment, performance evaluations, team communications, and HR actions.",
+    "status": "released",
+    "custodian_emails": ["lisa.johnson@acmecorp.com", "sarah.chen@acmecorp.com"]
+  }
+]
